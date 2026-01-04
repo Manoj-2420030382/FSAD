@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+}
+
+body {
+    background: #f5f5f5;
+    padding: 20px;
+}
+
+.table-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* IMPORTANT: separate borders to allow spacing */
+table {
+    width: 800px;
+    background: #fff;
+
+    border: 3px double #000;   /* DOUBLE OUTER BORDER */
+    border-collapse: separate;
+    border-spacing: 3px;       /* SPACE BETWEEN BOXES */
+}
+
+th, td {
+    border: 1px double #000;   /* DOUBLE LINE EACH BOX */
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    background: #fff;
+}
+
+/* Header */
+thead th {
+    font-weight: bold;
+}
+
+/* Topic column alignment */
+td:last-child {
+    text-align: left;
+}

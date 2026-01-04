@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Timetable (day 1-9)</title>
+<style>
+  :root{
+    --header-bg: #4a3f7a;
+    --header-bg-2: #544a86;
+    --header-text: #ffffff;
+    --alt-row: #f4f5f6;
+    --border: #e6e6e8;
+    --font: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  body{
+    margin: 18px;
+    font-family: var(--font);
+    color: #222;
+    background: #fff;
+  }
+
+  h1{ font-size:18px; margin-bottom:8px; color:#2f2f2f; }
+
+  .wrap{
+    border: 1px solid var(--border);
+    overflow: auto;
+    border-radius:6px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.04);
+  }
+
+  table.timetable{
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 1000px;      /* overall width - tweak as needed */
+    min-width: 900px;
+    table-layout: fixed;
+  }
+
+  thead th{
+    position: sticky;
+    top: 0;
+    padding: 12px 10px;
+    text-align: center;
+    background: linear-gradient(180deg,var(--header-bg), var(--header-bg-2));
+    color: var(--header-text);
+    font-weight:700;
+    font-size:13px;
+    border-right:1px solid rgba(255,255,255,0.08);
+    z-index: 4;
+  }
+
+  thead th.top-left{
+    left:0;
+    position: sticky;
+    z-index:6;
+    text-align:left;
+    padding-left:14px;
+  }
+
+  tbody th.day{
+    position: sticky;
+    left: 0;
+    background: #fff;
+    z-index:3;
+    padding: 12px 14px;
+    text-align:left;
+    font-weight:600;
+    border-right:1px solid var(--border);
+    white-space:nowrap;
+    min-width:80px;
+  }
+
+  td.slot{
+    padding:10px 8px;
+    font-size:12px;
+    line-height:1.1;
+    vertical-align:top;
+    text-align:left;
+    border-bottom:1px solid var(--border);
+    border-right:1px solid var(--border);
+    min-height:62px;
+    word-break:break-word;
+    background:#fff;
+  }
+
+  tbody tr:nth-child(even) td.slot{ background: var(--alt-row); }
+
+  .course{
+    display:block;
+    font-size:12px;
+    line-height:1.1;
+    padding:3px 6px;
+    border-radius:4px;
+    background: rgba(100,86,183,0.04);
+    color:#222;
+  }
+  .course .code{ font-weight:700; display:block; font-size:12px; }
+  .course .meta{ font-size:11px; color:#444; display:block; margin-top:4px; }
+
+  /* small dash cell */
+  .dash{ color:#9aa0a6; text-align:center; font-weight:600; }
+
+  @media (max-width:900px){
+    table.timetable{ width:900px; }
+  }
+</style>
+</head>
+<body>
+<h1>Weekly Timetable (Oday 1–9)</h1>
+<div class="wrap">
+  <table class="timetable" role="table" aria-label="Weekly timetable Oday 1 to 9">
+    <thead>
+      <tr>
+        <th class="top-left">Oday</th>
+        <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Monday -->
+      <tr>
+        <th class="day">Mon</th>
+        <td class="slot"><span class="course"><span class="code">24CS2202-P</span><span class="meta">S-6<br>RoomNo-HC-14C</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2202-P</span><span class="meta">S-6<br>RoomNo-HC-14C</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2255F-L</span><span class="meta">S-5<br>RoomNo-H-003</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2255F-L</span><span class="meta">S-5<br>RoomNo-H-003</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2203-L</span><span class="meta">S-6<br>RoomNo-H-005</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24SDCS02-S</span><span class="meta">S-7<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24SDCS02-S</span><span class="meta">S-7<br>RoomNo-H101</span></span></td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+      </tr>
+
+      <!-- Tuesday -->
+      <tr>
+        <th class="day">Tue</th>
+        <td class="slot"><span class="course"><span class="code">24MT2012-T</span><span class="meta">S-5<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24MT2012-T</span><span class="meta">S-5<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2202-L</span><span class="meta">S-6<br>RoomNo-H-107</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2202-L</span><span class="meta">S-6<br>RoomNo-H-107</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2203-S</span><span class="meta">S-6<br>RoomNo-H102</span></span></td>
+        <td class="slot dash">-</td>
+        <td class="slot"><span class="course"><span class="code">24CS2203-S</span><span class="meta">S-6<br>RoomNo-H102</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24SP2104-S</span><span class="meta">S-5<br>RoomNo-H-304</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24SP2104-S</span><span class="meta">S-5<br>RoomNo-H-304</span></span></td>
+      </tr>
+
+      <!-- Wednesday -->
+      <tr>
+        <th class="day">Wed</th>
+        <td class="slot"><span class="course"><span class="code">24SDCS02-S</span><span class="meta">S-7<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24SDCS02-S</span><span class="meta">S-7<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2204-L</span><span class="meta">S-9<br>RoomNo-H-305</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2204-L</span><span class="meta">S-9<br>RoomNo-H-305</span></span></td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+      </tr>
+
+      <!-- Thursday -->
+      <tr>
+        <th class="day">Thu</th>
+        <td class="slot"><span class="course"><span class="code">24MT2012-L</span><span class="meta">S-5<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24MT2012-L</span><span class="meta">S-5<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2203-L</span><span class="meta">S-6<br>RoomNo-H-005</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2203-L</span><span class="meta">S-6<br>RoomNo-H-005</span></span></td>
+        <td class="slot"><span class="course"><span class="code">23UC0014-S</span><span class="meta">S-9<br>RoomNo-HC-14C</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2204-S</span><span class="meta">S-9<br>RoomNo-H-004</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2204-S</span><span class="meta">S-9<br>RoomNo-H-004</span></span></td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+      </tr>
+
+      <!-- Friday -->
+      <tr>
+        <th class="day">Fri</th>
+        <td class="slot"><span class="course"><span class="code">24CS2255F-P</span><span class="meta">S-5<br>RoomNo-H103</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2255F-P</span><span class="meta">S-5<br>RoomNo-H103</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24SDCS02-L</span><span class="meta">S-7<br>RoomNo-H-404</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2203-P</span><span class="meta">S-6<br>RoomNo-H103</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2203-P</span><span class="meta">S-6<br>RoomNo-H103</span></span></td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+      </tr>
+
+      <!-- Saturday -->
+      <tr>
+        <th class="day">Sat</th>
+        <td class="slot"><span class="course"><span class="code">24CS2204-P</span><span class="meta">S-9<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2204-P</span><span class="meta">S-9<br>RoomNo-H101</span></span></td>
+        <td class="slot"><span class="course"><span class="code">24CS2204-L</span><span class="meta">S-9<br>RoomNo-H-305</span></span></td>
+        <td class="slot dash">-</td>
+        <td class="slot"><span class="course"><span class="code">24CS2202-L</span><span class="meta">S-6<br>RoomNo-H101</span></span></td>
+        <td class="slot dash">-</td>
+        <td class="slot"><span class="course"><span class="code">23UC0014-S</span><span class="meta">S-9<br>RoomNo-H-305</span></span></td>
+        <td class="slot dash">-</td>
+        <td class="slot dash">-</td>
+      </tr>
+
+    </tbody>
+  </table>
+</div>
+</body>
+</html>
